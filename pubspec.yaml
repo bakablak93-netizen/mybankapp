@@ -11,7 +11,7 @@ dependencies:
   flutter:
     sdk: flutter
   shared_preferences: ^2.2.2
-  local_auth: ^1.1.6
+  local_auth: ^2.1.2  # ← ИЗМЕНИТЕ ЭТУ СТРОКУ
   fl_chart: ^0.66.0
 
 dev_dependencies:
